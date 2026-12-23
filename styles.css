@@ -82,6 +82,13 @@ img {
   gap: 4px;
 }
 
+.proto-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+}
+
 @media (min-width: 900px) {
   .proto-modes {
     display: inline-flex;
