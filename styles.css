@@ -217,6 +217,11 @@ img {
   letter-spacing: -0.02em;
 }
 
+.hero-card h1 em {
+  font-style: italic;
+  color: var(--bc-orange);
+}
+
 .hero-media-col {
   order: 3;
 }
