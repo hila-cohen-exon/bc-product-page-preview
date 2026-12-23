@@ -347,11 +347,6 @@ img {
   transform: translateY(2px);
 }
 
-.amazon-wordmark-sm {
-  height: 19px;
-  transform: translateY(3px);
-}
-
 @media (min-width: 760px) {
   .bc-badge {
     padding: 6px 14px;
@@ -365,10 +360,6 @@ img {
 
   .amazon-wordmark {
     height: 22px;
-  }
-
-  .amazon-wordmark-sm {
-    height: 20px;
   }
 }
 
@@ -1123,7 +1114,6 @@ html.preview-mobile .hero-info-col { display: contents; }
 html.preview-mobile .bc-badge { padding: 5px 12px; font-size: 13.5px; }
 html.preview-mobile .hero-store { font-size: 12.5px; gap: 6px; }
 html.preview-mobile .amazon-wordmark { height: 20px; }
-html.preview-mobile .amazon-wordmark-sm { height: 19px; }
 html.preview-mobile .hero-media-col { order: 3; }
 html.preview-mobile .hero-media { width: 192px; }
 html.preview-mobile .hero-card h1 { font-size: 21px; line-height: 1.18; }
