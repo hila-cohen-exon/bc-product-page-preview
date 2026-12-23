@@ -176,11 +176,13 @@ img {
 
 /* ABOVE THE FOLD: Mobile uses full-viewport false-bottom; desktop flows naturally into the page */
 .hero-stage {
-  min-height: calc(100svh - 54px);
+  min-height: 100vh;
+  min-height: 100lvh;
+  min-height: max(100vh, 100dvh, 100lvh);
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  padding: 14px 0 18px;
+  justify-content: flex-start;
+  padding: clamp(16px, 3.5svh, 30px) 0 32px;
 }
 
 @media (min-width: 760px) {
@@ -1106,11 +1108,11 @@ html.preview-mobile .bc-header {
 }
 
 html.preview-mobile .hero-stage {
-  min-height: calc(844px - 54px);
+  min-height: 844px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  padding: 14px 0 18px;
+  justify-content: flex-start;
+  padding: 20px 0 32px;
 }
 html.preview-mobile .hero-card {
   grid-template-columns: 1fr;
