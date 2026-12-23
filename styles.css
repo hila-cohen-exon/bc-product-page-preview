@@ -215,11 +215,7 @@ img {
   font-weight: 800;
   color: var(--bc-title);
   letter-spacing: -0.02em;
-}
-
-.hero-card h1 em {
-  font-style: italic;
-  color: var(--bc-orange);
+  text-wrap: balance;
 }
 
 .hero-media-col {
