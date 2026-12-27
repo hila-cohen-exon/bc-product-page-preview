@@ -170,7 +170,7 @@ const PRODUCTS = {
     imageAlt: "meilun Bandage Bodycon Cocktail Dress in Black",
     h1: "Look effortlessly put-together for date night in minutes.",
     heroCopy:
-      "Our top pick for date-night dressing: this meilun Bandage Cocktail Dress pairs thick, curve-sculpting stretch fabric with a sleek V-neckline for a polished, confident fit—all night long. Backed by Amazon’s 30-day returns.",
+      "Our top pick for date-night dressing: we chose the meilun Bandage Dress because it gives you that effortless, pulled-together silhouette without sheer fabric, riding up, or endless outfit changes. Backed by Amazon’s 30-day returns.",
     stickyTitle: "meilun Bandage Cocktail Dress",
     stickySubtitle: "V-neck · Sculpting stretch fit",
     problem: {
