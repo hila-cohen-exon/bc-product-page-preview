@@ -82,7 +82,8 @@ img {
   gap: 4px;
 }
 
-.proto-badges {
+.proto-badges,
+.proto-products {
   display: inline-flex;
   flex-wrap: wrap;
   justify-content: center;
