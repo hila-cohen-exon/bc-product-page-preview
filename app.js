@@ -170,7 +170,7 @@ const PRODUCTS = {
     imageAlt: "meilun Bandage Bodycon Cocktail Dress in Black",
     h1: "The Bandage Dress That Smooths, Sculpts, and Never Rides Up.",
     heroCopy:
-      "Our top pick for date-night dressing: we chose the meilun Bandage Dress because it gives you that effortless, pulled-together silhouette without sheer fabric, riding up, or endless outfit changes. Backed by Amazon’s 30-day returns.",
+      "Our top pick for nights out: we chose the meilun Bandage Dress for its thick, non-sheer knit and clean V-neck—so you look put-together in one zip. Backed by Amazon’s 30-day returns.",
     stickyTitle: "meilun Bandage Cocktail Dress",
     stickySubtitle: "V-neck · Sculpting stretch fit",
     problem: {
