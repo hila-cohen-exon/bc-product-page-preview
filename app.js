@@ -165,10 +165,10 @@ const PRODUCTS = {
   bakblade: snapshotCurrentProduct(),
   dress: {
     asin: "B00JG3FCVO",
-    docTitle: "Look effortlessly put-together for date night in minutes. — meilun Bandage Cocktail Dress | Best Choice",
+    docTitle: "The Bandage Dress That Smooths, Sculpts, and Never Rides Up. — meilun Bandage Cocktail Dress | Best Choice",
     image: "https://m.media-amazon.com/images/I/71K500ti8xL._AC_SY879_.jpg",
     imageAlt: "meilun Bandage Bodycon Cocktail Dress in Black",
-    h1: "Look effortlessly put-together for date night in minutes.",
+    h1: "The Bandage Dress That Smooths, Sculpts, and Never Rides Up.",
     heroCopy:
       "Our top pick for date-night dressing: we chose the meilun Bandage Dress because it gives you that effortless, pulled-together silhouette without sheer fabric, riding up, or endless outfit changes. Backed by Amazon’s 30-day returns.",
     stickyTitle: "meilun Bandage Cocktail Dress",
