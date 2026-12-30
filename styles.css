@@ -361,6 +361,13 @@ img {
   transform: translateY(3px);
 }
 
+.target-wordmark {
+  display: block;
+  width: auto;
+  height: 21px;
+  transform: translateY(1px);
+}
+
 @media (min-width: 760px) {
   .bc-badge {
     padding: 6px 14px;
@@ -374,6 +381,10 @@ img {
 
   .amazon-wordmark {
     height: 27px;
+  }
+
+  .target-wordmark {
+    height: 23px;
   }
 }
 
